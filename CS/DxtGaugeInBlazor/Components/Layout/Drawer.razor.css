@@ -10,7 +10,7 @@
     visibility: visible;
     width: 100%;
     z-index: 99;
-    background-color: var(--dxds-color-surface-backdrop-default-rest);
+    background-color: var(--dxds-color-bg-backdrop);
 }
 
 .navigation-drawer.mobile.panel-closed .navigation-drawer-shading {

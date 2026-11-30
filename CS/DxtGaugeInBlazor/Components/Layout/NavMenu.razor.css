@@ -5,11 +5,11 @@
     --dxbl-menu-top-right-border-radius: 0;
     --dxbl-menu-item-padding-x: 1.125rem;
     --dxbl-menu-item-padding-y: 0.5rem;
-    --dxbl-menu-item-color: var(--dxds-color-content-neutral-default-static-dark-rest);
-    --dxbl-menu-item-image-color: var(--dxds-color-content-neutral-default-static-dark-rest);
-    --dxbl-menu-item-hover-bg: rgb(from var(--dxds-color-surface-neutral-default-static-light-rest) r g b / 0.15);
-    --dxbl-menu-item-hover-color: var(--dxds-color-content-neutral-default-static-dark-hovered);
-    --dxbl-menu-item-hover-image-color: var(--dxds-color-content-neutral-default-static-dark-hovered);
+    --dxbl-menu-item-color: var(--dxds-color-content-static-dark);
+    --dxbl-menu-item-image-color: var(--dxds-color-content-static-dark);
+    --dxbl-menu-item-hover-bg: rgb(from var(--dxds-color-bg-static-light) r g b / 0.15);
+    --dxbl-menu-item-hover-color: var(--dxds-color-content-static-dark);
+    --dxbl-menu-item-hover-image-color: var(--dxds-color-content-static-dark);
 
     background: none;
 }
@@ -19,5 +19,5 @@
 }
 
 ::deep .menu-item-active {
-    background-color: rgb(from var(--dxds-color-surface-neutral-default-static-light-rest) r g b / 0.05);
+    background-color: rgb(from var(--dxds-color-bg-static-light) r g b / 0.05);
 }

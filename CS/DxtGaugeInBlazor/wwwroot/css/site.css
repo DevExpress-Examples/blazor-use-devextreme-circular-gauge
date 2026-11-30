@@ -26,19 +26,19 @@ html, body {
 }
 
 .text-danger {
-    color: var(--dxds-color-content-danger-default-rest);
+    color: var(--dxds-color-content-danger);
 }
 
 .valid.modified:not([type=checkbox]) {
-    outline: 1px solid var(--dxds-color-border-success-default-rest);
+    outline: 1px solid var(--dxds-color-border-success);
 }
 
 .invalid {
-    outline: 1px solid var(--dxds-color-border-danger-default-rest);
+    outline: 1px solid var(--dxds-color-border-danger);
 }
 
 .validation-message {
-    color: var(--dxds-color-content-danger-default-rest);
+    color: var(--dxds-color-content-danger);
 }
 
 .button-link {
@@ -54,7 +54,7 @@ html, body {
 
 .title.title-secondary {
     padding: 0.313rem 0 0;
-    color: var(--dxds-color-content-secondary-default-rest);
+    color: var(--dxds-color-content);
 }
 
 .title-header-text {
