@@ -8,7 +8,7 @@
     justify-content: center;
     padding: 2.5rem 1.5rem 1.5rem;
     width: 16.875rem;
-    border: 1px solid var(--dxds-color-border-neutral-default-rest);
+    border: 1px solid var(--dxds-color-border);
 }
 
 .counter-block .counter-content {

@@ -3,7 +3,7 @@
     height: 7.5rem;
     transition: box-shadow 0.2s;
     width: 14.375rem;
-    border: 1px solid var(--dxds-color-border-neutral-default-rest);
+    border: 1px solid var(--dxds-color-border);
 }
 
 .tile:hover {
@@ -23,12 +23,12 @@
     height: 2.75rem;
     padding: 0.75rem;
     width: 2.75rem;
-    border: 1px solid var(--dxds-color-border-neutral-default-rest);
+    border: 1px solid var(--dxds-color-border);
 }
 
 ::deep .tile-title {
     align-self: center;
-    color: var(--dxds-color-content-neutral-default-rest);
+    color: var(--dxds-color-content);
     font-size: var(--dxds-font-size-base-md);
     font-weight: var(--dxds-font-weight-base-strong);
     letter-spacing: var(--dxds-letter-spacing-base-md);
@@ -36,7 +36,7 @@
 }
 
 ::deep .tile-description {
-    color: var(--dxds-color-content-neutral-subdued-rest);
+    color: var(--dxds-color-content-subtle);
     font-size: var(--dxds-font-size-base-sm);
     font-weight: var(--dxds-font-weight-base-default);
     letter-spacing: var(--dxds-letter-spacing-base-sm);
